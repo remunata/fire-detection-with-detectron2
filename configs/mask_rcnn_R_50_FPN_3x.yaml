@@ -1,0 +1,8 @@
+_BASE_: "./Base-RCNN-FPN.yaml"
+MODEL:
+  RESNETS:
+    DEPTH: 50
+  WEIGHTS: https://dl.fbaipublicfiles.com/detectron2/COCO-InstanceSegmentation/mask_rcnn_R_50_FPN_3x/137849600/model_final_f10217.pkl
+  ROI_HEADS:
+    NUM_CLASSES: 2
+OUTPUT_DIR: ./outputs/r50_fpn
